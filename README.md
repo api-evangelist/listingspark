@@ -64,5 +64,97 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ListingSpark is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+ListingSpark is a licensed brokerage that offers a software‑driven platform for buying and selling residential real estate in Texas, Florida, Georgia, and Tennessee. It provides flat‑fee services for homeowners, investors, and buyers, handling MLS listings, showings, negotiations, and closing support without charging a percentage commission.
+
+**Areas:** Real Estate · MLS · Flat Fee Brokerage · Home Sellers · Home Buyers · Investors
+
+## ListingSpark on APIs.io
+
+Everything profiled for ListingSpark is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/listingspark/](https://apis.io/providers/listingspark/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [ListingSpark API](https://apis.io/apis/listingspark/listingspark-api/) — ListingSpark provides real estate listing services. API documentation is available at the app subdomain.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ListingSpark Domain Security](https://apis.io/security/listingspark/listingspark-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ListingSpark Plans Pricing](https://apis.io/plans/listingspark/listingspark-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.listingspark.com/)
+- [Getting started](https://www.listingspark.com/get-started/)
+- [Pricing](https://www.listingspark.com/pricing/)
+- [Blog](https://www.listingspark.com/blog)
+- [Terms of service](https://app.listingspark.com/tos)
+- [Privacy policy](https://app.listingspark.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 20.9** — emerging · rubric 0.27.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 60.0 |
+
+**Agent readiness 21.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/listingspark/](https://apis.io/providers/listingspark/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ListingSpark: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/listingspark/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
